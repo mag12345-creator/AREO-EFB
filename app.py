@@ -9,5 +9,10 @@ import requests as vs
 url = "https://data.vatsim.net/v3/vatsim-data.json"
 data=requests(get)json()
 tail=st.text_input("YOUR CALLSIGN")
-
+for pilot in data["pilots"]
+if pilot["callsign"]==tail:
+   arrival=pilot["arrival"]
+  route=pilot["route"]
+   st.write(f"Route: {route}")
+   st.write(f"Arrival: {arrival}")
 

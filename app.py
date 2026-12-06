@@ -13,7 +13,7 @@ tail=st.text_input("YOUR CALLSIGN")
 for pilot in data["pilots"]:
     if pilot["callsign"]==tail:
        arrival=pilot["flight_plan"]["arrival"]
-       route=pilot["callsign"]["route"]
+       route=pilot["flight_plan"]["route"]
        st.write(f"Route: {route}")
        st.write(f"Arrival: {arrival}")
 

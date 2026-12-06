@@ -19,9 +19,9 @@ for pilot in data["pilots"]:
 import pandas as pd
 @st.cache_data
 def load_airports():
-url = "https://raw.githubusercontent.com/jpatokal/openflights/master/data/airports.dat"
-cols = ["id","name","city","country","iata","icao","lat","lon","alt","tz","dst","tzdb","type","source"]
-df = pd.read_csv(url, names=cols, header=None)
-return {row.icao: (row.lat, row.lon) for row in df.itertuples() if row.icao}
-airports = load_airports()
+    url = "https://raw.githubusercontent.com/jpatokal/openflights/master/data/airports.dat"
+    cols = ["id","name","city","country","iata","icao","lat","lon","alt","tz","dst","tzdb","type","source"]
+    df = pd.read_csv(url, names=cols, header=None)
+    return {row.icao: (row.lat, row.lon) for row in df.itertuples() if row.icao}
+    airports = load_airports()
 
